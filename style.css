@@ -45,6 +45,52 @@ header .quote-btn {
 .hero-left {
     max-width: 600px;
 }
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  position: relative;
+  width: 55px;   /* adjust size as needed */
+  height: 55px;
+}
+
+.logo-icon .circle {
+  position: absolute;
+  top: 11px;
+  left: -22px;
+  width: 57px;
+  /* bottom: 15px; */
+}
+
+.logo-icon .arrow1 {
+  position:absolute;
+  top: -5px;   /* adjust until it matches reference */
+  left: 19px;
+  width: 31px;
+}
+
+.logo-icon .arrow2 {
+  position: absolute;
+  top: 17px;   /* adjust until it matches reference */
+  left: -6px;
+  width: 24px;
+}
+
+.logo-text h1 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+}
+
+.logo-text span {
+  font-size: 14px;
+  color: #666;
+  font-weight: 400;
+}
 .hero-left h1 {
     font-size: 48px;
     line-height: 1.2;
@@ -237,3 +283,18 @@ header .quote-btn {
     }
 }
     
+/* Default: Desktop view */
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}
